@@ -15,40 +15,39 @@ This is an example based on the tutorial here: http://www.ai-junkie.com/ga/intro
     Flock size set to: 100
     Please enter a target number: 42
     Searching for a solution with an answer of 42...
-    Solution found!  (294 generations)
+    Solution found!  (4 generations)
     Genome: MathBot
-        Allele 0: 6
-        Allele 1: 5
-        Allele 2: 1
-        Allele 3: *
-        Allele 4:  
+        Allele 0: -
+        Allele 1: +
+        Allele 2: -
+        Allele 3: 2
+        Allele 4: 8
         Allele 5: 7
-        Allele 6: 4
-        Allele 7: /
-        Allele 8: *
+        Allele 6: -
+        Allele 7:  
+        Allele 8:  
         ----------
         Allele 0: 6
-        Allele 1: 5
-        Allele 2: 1
+        Allele 1: 3
+        Allele 2: 4
         Allele 3: *
-        Allele 4:  
-        Allele 5: 7
-        Allele 6: 4
-        Allele 7: /
-        Allele 8: *
+        Allele 4: 7
+        Allele 5: 6
+        Allele 6: 2
+        Allele 7: 2
+        Allele 8: 6
     Phenotype: MathBot
       Allele 0: 6
-      Allele 1: 5
-      Allele 2: 1
+      Allele 1: 3
+      Allele 2: 4
       Allele 3: *
-      Allele 4:  
-      Allele 5: 7
-      Allele 6: 4
-      Allele 7: /
-      Allele 8: *
+      Allele 4: 7
+      Allele 5: 6
+      Allele 6: 2
+      Allele 7: 2
+      Allele 8: 6
         Formula:     6 * 7 
         Total value: 42
-
 
 
 ### Example 2 -- A "non-traditional" genetic algorithm that more closely mimics real life
