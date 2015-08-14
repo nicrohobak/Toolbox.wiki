@@ -1,9 +1,7 @@
-# Examples
-
 Some sample output from some of the examples in the Toolbox.
 
-## Genetics
-### Example 1 -- A "traditional" style genetic algorithm (one that can learn a specific task)
+# Genetics
+## Example 1 -- A "traditional" style genetic algorithm (one that can learn a specific task)
 
 This is an example based on the tutorial here: http://www.ai-junkie.com/ga/intro/gat1.html
 
@@ -50,7 +48,7 @@ This is an example based on the tutorial here: http://www.ai-junkie.com/ga/intro
         Total value: 42
 
 
-### Example 2 -- A "non-traditional" genetic algorithm that more closely mimics real life
+## Example 2 -- A "non-traditional" genetic algorithm that more closely mimics real life
 
 This example is intended to show how this library was originally built to be used; as a procedural generation style genetic algorithm (for creating video game NPCs, etc.)
 
@@ -173,9 +171,9 @@ This example is intended to show how this library was originally built to be use
     ------------------------------------------------------------
 
 
-## NeuralNetwork
+# NeuralNetwork
 
-### Example 1 -- XOR (The "Hello World!" of Neural Networks)
+## Example 1 -- XOR (The "Hello World!" of Neural Networks)
 
     $ ./example
     ---------------------------------------
@@ -262,7 +260,7 @@ This example is intended to show how this library was originally built to be use
        ON,  ON: 0.023081
     ---------------------------------------
 
-### Example 2 -- Another tutorial implementation
+## Example 2 -- Another tutorial implementation
 
     ---------------------------------------
      http://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/
